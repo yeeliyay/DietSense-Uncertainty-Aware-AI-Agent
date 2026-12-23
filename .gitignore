@@ -1,0 +1,67 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.pfx
+
+# Private records, licensed datasets and generated indexes
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.npz
+*.npy
+*.xlsx
+*.xls
+data/source_workbooks/
+data/private/
+data/exports/
+data/*
+!data/seed_foods.csv
+daily_health_history*.csv
+DietSense-detailed-*.md
+DietSense-Gemini-*.md
+
+# Python and model artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+.cache/
+models/
+huggingface/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Editor/OS files and local archives
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+
+# Data files and personal reports outside the data directory
+*.csv
+!data/seed_foods.csv
+*.tsv
+*.parquet
+*.jsonl
+*.log
+exports/
+private/
