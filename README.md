@@ -4,13 +4,11 @@
 
 中文自然語言飲食與運動紀錄研究專案。結合 Google Gemini、Python、Streamlit、SQLite 與選用的多語言 Embedding，探索具來源追蹤及不確定性標示的領域 AI Agent。
 
-**版本：v8.4（GitHub 公開程式版）**
-
-本版保留原有 v8.4 的模型選擇、營養換算、自動儲存、詳細分析及 Gemini 503 重試架構。公開版不包含第三方完整營養資料庫、原始 Excel、向量索引、API 金鑰或個人健康紀錄。這是本機、單人研究原型，而不是線上多人服務或醫療產品。
+目前 DietSense 無法直接透過 GitHub Pages 完整運作，主要原因是我們的專案不只是網頁前端，而是具有 Python 後端、AI 推論及資料庫的動態應用程式。GitHub Pages 本身不支援伺服器端 Python 程式執行。
 
 ## 系統介面（Interface）
 
-![DietSense v8.4 系統主畫面](docs/images/dietsense-interface.webp)
+![DietSense 系統主畫面](docs/images/dietsense-interface.webp)
 
 *DietSense 主畫面：個人設定、熱量總覽、飲食與運動紀錄、每日分析及 Gemini 一鍵記錄。*
 
@@ -78,7 +76,7 @@ USE_EMBEDDING=0
 
 ## 恢復本機食品與運動檢索
 
-### 方式 A：已有合法取得的 v8.4 資料庫
+### 方式 A：已有合法取得的資料庫
 
 將自己原專案中的 `data/nutrition_catalog.sqlite` 複製到新專案同一路徑。**僅限本機或獲授權使用的環境**，不要將該檔案提交到公共 Repository。
 
